@@ -39,6 +39,7 @@ General-purpose simulation environments used for UAV development and robotics.
 - [PyBullet](https://github.com/bulletphysics/bullet3) — Physics simulation for robotics, reinforcement learning, and UAV modeling.
 - [MuJoCo](https://mujoco.org/) — Physics engine for simulating complex robotic systems.
 - [CoppeliaSim](https://www.coppeliarobotics.com/) — Simulation platform for robotics and UAV systems.
+- [Kestrel Autonomy](https://github.com/Darthh/kestrel-autonomy) — Open-source simulator for GPS-denied UAV navigation and mission autonomy, with GNSS jamming, spoofing and sensor faults.
 
 ## AI & Reinforcement Learning Environments
 
