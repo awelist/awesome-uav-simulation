@@ -1,23 +1,23 @@
-# Awesome UAV Simulation [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome UAV Simulation
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of simulators, frameworks, tools, and resources for UAV simulation — enabling testing, training, and validation of drone systems in virtual environments.
 
-## Contents
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
 
 - [Flight Simulators](#flight-simulators)
-- [Physics & Robotics Simulators](#physics--robotics-simulators)
-- [AI & Reinforcement Learning Environments](#ai--reinforcement-learning-environments)
-- [Digital Twins & Synthetic Environments](#digital-twins--synthetic-environments)
-- [Simulation Tooling & Integration](#simulation-tooling--integration)
-- [Datasets & Synthetic Data](#datasets--synthetic-data)
-- [Research & Resources](#research--resources)
+- [Physics & Robotics Simulators](#physics-robotics-simulators)
+- [AI & Reinforcement Learning Environments](#ai-reinforcement-learning-environments)
+- [Digital Twins & Synthetic Environments](#digital-twins-synthetic-environments)
+- [Simulation Tooling & Integration](#simulation-tooling-integration)
+- [Datasets & Synthetic Data](#datasets-synthetic-data)
+- [Research & Resources](#research-resources)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of simulators, frameworks, tools, and resources for UAV simulation — enabling testing, training, and validation of drone systems in virtual environments.
 
 ## Flight Simulators
 
@@ -95,7 +95,7 @@ Educational materials and research on UAV simulation and modeling.
 - [Awesome UAV & Drone AI](https://github.com/awelist/awesome-uav-drone-ai) — AI and ML resources for UAV systems.
 - [Awesome Flight Log Analysis](https://github.com/awelist/awesome-flight-log-analysis) — Tools for analyzing UAV flight logs.
 - [Awesome Robotics](https://github.com/awelist/awesome-robotics) — General robotics frameworks and tools.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
